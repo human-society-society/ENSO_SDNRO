@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz

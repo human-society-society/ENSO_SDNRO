@@ -1,0 +1,204 @@
+{
+  "step": "7B.2",
+  "step_name": "publication_figures_tables_and_zero_error_audit",
+  "mode": "full",
+  "timestamp_utc": "2026-12-03T13:13:53Z",
+  "wall_clock_s": 31.0,
+  "step7c_started": false,
+  "gates": {
+    "S7B-G1": {
+      "gate": "S7B-G1_frozen_28_unchanged",
+      "pass": true,
+      "n_files": 28,
+      "mismatch": []
+    },
+    "S7B-G2": {
+      "gate": "S7B-G2_zero_numeric_discrepancy",
+      "pass": true,
+      "n_registry_entries": 1058,
+      "n_source_verified": 998,
+      "source_mismatch": [],
+      "n_decimal_tokens_checked": 2551,
+      "unregistered_tokens": [],
+      "n_unregistered_tokens": 0,
+      "missing_anchors": [],
+      "n_missing_anchors": 0
+    },
+    "S7B-G3": {
+      "gate": "S7B-G3_jargon_lint_pass",
+      "pass": true,
+      "n_violations": 0,
+      "violations": []
+    },
+    "S7B-G4": {
+      "gate": "S7B-G4_figures_integrity",
+      "pass": true,
+      "n_files_expected": 20,
+      "n_files_ok": 20,
+      "generation_warnings": [],
+      "details": [
+        {
+          "file": "results/figures/fig1_climatology_and_mechanism.pdf",
+          "exists": true,
+          "bytes": 48001
+        },
+        {
+          "file": "results/figures/fig1_climatology_and_mechanism.png",
+          "exists": true,
+          "bytes": 330878,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/fig2_assimilation_and_causal_hindcast.pdf",
+          "exists": true,
+          "bytes": 62143
+        },
+        {
+          "file": "results/figures/fig2_assimilation_and_causal_hindcast.png",
+          "exists": true,
+          "bytes": 571086,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/fig3_cnop_sensitivity_regime_shift.pdf",
+          "exists": true,
+          "bytes": 38209
+        },
+        {
+          "file": "results/figures/fig3_cnop_sensitivity_regime_shift.png",
+          "exists": true,
+          "bytes": 296086,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/fig4_cnop_synergy_and_gate_mechanism.pdf",
+          "exists": true,
+          "bytes": 40526
+        },
+        {
+          "file": "results/figures/fig4_cnop_synergy_and_gate_mechanism.png",
+          "exists": true,
+          "bytes": 412394,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/fig5_tao_degradation_asymmetry.pdf",
+          "exists": true,
+          "bytes": 45628
+        },
+        {
+          "file": "results/figures/fig5_tao_degradation_asymmetry.png",
+          "exists": true,
+          "bytes": 316091,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/fig6_tight_budget_targeting_tradeoff.pdf",
+          "exists": true,
+          "bytes": 50998
+        },
+        {
+          "file": "results/figures/fig6_tight_budget_targeting_tradeoff.png",
+          "exists": true,
+          "bytes": 598530,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/si/figS1_bpf_validation_and_hindcast_diag.pdf",
+          "exists": true,
+          "bytes": 31851
+        },
+        {
+          "file": "results/figures/si/figS1_bpf_validation_and_hindcast_diag.png",
+          "exists": true,
+          "bytes": 273173,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/si/figS2_cnop_ablations_and_radius.pdf",
+          "exists": true,
+          "bytes": 29470
+        },
+        {
+          "file": "results/figures/si/figS2_cnop_ablations_and_radius.png",
+          "exists": true,
+          "bytes": 244691,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/si/figS3_static_backbone_top15.pdf",
+          "exists": true,
+          "bytes": 36133
+        },
+        {
+          "file": "results/figures/si/figS3_static_backbone_top15.png",
+          "exists": true,
+          "bytes": 136827,
+          "dpi": 300.0
+        },
+        {
+          "file": "results/figures/si/figS4_counterfactual_2020_2024_proxy.pdf",
+          "exists": true,
+          "bytes": 25491
+        },
+        {
+          "file": "results/figures/si/figS4_counterfactual_2020_2024_proxy.png",
+          "exists": true,
+          "bytes": 127502,
+          "dpi": 300.0
+        }
+      ]
+    },
+    "S7B-G5": {
+      "gate": "S7B-G5_unit_conversion_check",
+      "pass": true,
+      "n_h_entries": 276,
+      "n_convert_violations": 0,
+      "checks": [
+        {
+          "anchor": "full-array h_W RMSE displays 1.574 m (not 0.157)",
+          "display": 1.574,
+          "convert": 10.0,
+          "pass": true
+        }
+      ],
+      "note": "h_E/h_W/m_W: 1 internal unit = 10 m; T: 1 unit = 1 K; tau_x: 1 unit = 1e-2 N/m^2; time: months; I_dec: dimensionless (s.d.)"
+    },
+    "S7B-G6": {
+      "gate": "S7B-G6_pdflatex_compile_zero_error",
+      "pass": true,
+      "n_tables_compiled": 7,
+      "returncode": 0
+    },
+    "S7B-G7": {
+      "gate": "S7B-G7_physical_units_and_caliber_lock",
+      "pass": true,
+      "cnop_nats_violations": 0,
+      "stale_0598_hits": 0,
+      "m3_amplitude_cap_locked": 0.609,
+      "blocking1_hazard_ci_fixed": "11.68 [9.58, 14.48]",
+      "fig5c_dmse_m2_converted": "[13.84, 17.39] m^2",
+      "minor_polish_all_closed": true
+    }
+  },
+  "all_hard_gates_pass": true,
+  "n_registry_entries": 1058,
+  "figure_texts_linted": 1430,
+  "frozen_sha256_before": {
+    "src/sd_nro.py": "0e83d8daefa4b237de70b57aa73c9e6b36302c6d97152b885ef584bbd29e2784",
+    "src/baselines.py": "ea2f39ed0e1ab28f2fc61e331494e87519d54963b45d3de3abb564ada6012ce2",
+    "src/step3_metrics.py": "a13a18371820a9e06e058b30eb82f3dddce9a9796c0552dcac8308093ac48c21",
+    "src/step3_calibration.py": "a004b47a748347bef39bf92dacb9e5e272873d0e77f266059c144a97e51650b5",
+    "src/step4_hindcast_eval.py": "6ce056710817354f0b1d1f419456eb0612c73a0216d9f6250e7fec0d2355cec6",
+    "results/models/step3_fitted_params.npz": "021deaf85b310e67cd55d38d6d1588617b779ba439dd34764781678e0f390b67",
+    "results/exp2/step4_assimilation_states.npz": "3af2d0ddf47e339d76535513a354c132b2d23c1ae97c1e62a7f583aa32eff09e",
+    "results/exp3/step5_cnop_results.npz": "68de52041205642cb31e0efbfae67e8a7c4c225b9a79e35db60be11c089e58af",
+    "results/audit/step5_exp3_audit.json": "fb6bead527e0259fcb99ec937f68322ae3b7b8b8effd38b4184a9bf346e3e868",
+    "results/audit/step5_6_supplement.json": "819ce39bd00073db986701a7d950f7a219b492f61e1b22225ff83e82de850587",
+    "data_processed/tao_nominal_sites.parquet": "9258fb8b2d07e132261964f26852e30dd46a905e3840caf6cd2fe694d0c16504",
+    "results/exp4_exp5/step6_exp4_osse_results.npz": "96dc1227c92a6486fbad4f222daf9fc60a2472470bee2ce14235f2a22dadff8b",
+    "results/exp4_exp5/step6_exp5_tpos_results.npz": "66a14ef68d7286b24de36dbea7d98e2ff3d8a7ecc9d0bdac43980d70554e93aa",
+    "results/audit/step6_exp4_exp5_audit.json": "ac0de027e599493f2334a84a8a781df4e40500fdbe108f0924895e147c604557"
+  },
+  "smoke_mode": false
+}

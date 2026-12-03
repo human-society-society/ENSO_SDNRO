@@ -1,0 +1,50 @@
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrrrl}
+\toprule
+Parameter & Mode A & Mode B & Laplace SE (A) & Physical bounds \\
+\midrule
+d\_E0 & 0.1990 & 0.2331 & --- & [0.05, 0.8] \\
+d\_Ec & -0.0269 & 0.0060 & --- & [-0.35, 0.35] \\
+d\_Es & 0.1167 & 0.0048 & --- & [-0.35, 0.35] \\
+gamma\_E0 & 0.1931 & 0.2152 & --- & [0.02, 0.8] \\
+gamma\_Ec & -0.1406 & -0.1370 & --- & [-0.35, 0.35] \\
+gamma\_Es & 0.0156 & 0.0007 & --- & [-0.35, 0.35] \\
+beta\_E & 0.0000 & 0.0136 & --- & [0, 1] \\
+d\_C0 & 0.0500 & 0.0966 & --- & [0.05, 0.8] \\
+d\_Cc & 0.0272 & 0.0306 & --- & [-0.35, 0.35] \\
+d\_Cs & 0.0322 & -0.0160 & --- & [-0.35, 0.35] \\
+gamma\_C & 0.1007 & 0.0899 & --- & [-0.2, 0.6] \\
+gamma\_CE & -0.0094 & -0.0046 & --- & [-0.2, 0.6] \\
+beta\_C & 0.1312 & 0.1201 & --- & [0, 1] \\
+alpha\_CE & 0.0778 & 0.1059 & --- & [0, 0.6] \\
+r\_E & 0.1623 & 0.1662 & --- & [0.01, 0.4] \\
+r\_W & 0.1197 & 0.1240 & --- & [0.01, 0.4] \\
+delta\_E & 0.2476 & 0.2368 & --- & [0.05, 1] \\
+alpha\_W0 & 0.2976 & 0.2868 & --- & [0.05, 1.5] \\
+kappa & 0.0376 & 0.0313 & --- & [0.02, 0.8] \\
+d\_tau & 0.5970 & 0.8264 & --- & [0.4, 3.5] \\
+mu\_10 & 0.2497 & 0.3137 & --- & [0, 3] \\
+mu\_1c & -0.1411 & -0.0891 & --- & [-1.2, 1.2] \\
+mu\_1s & -0.1235 & -0.1535 & --- & [-1.2, 1.2] \\
+mu\_20 & 0.2159 & 0.4617 & --- & [0, 3] \\
+mu\_2c & 0.0582 & 0.1454 & --- & [-1.2, 1.2] \\
+mu\_2s & -0.1223 & -0.0493 & --- & [-1.2, 1.2] \\
+sigma\_E & 0.2533 & 0.3180 & --- & [0.03, 1.5] \\
+sigma\_C & 0.1351 & 0.2429 & --- & [0.03, 1.5] \\
+sigma\_hE & 0.4682 & 0.4752 & --- & [0.03, 1.5] \\
+sigma\_hW & 0.2941 & 0.2940 & --- & [0.03, 1.5] \\
+sigma\_tau0 & 0.8682 & 0.8897 & --- & [0.05, 1.5] \\
+sigma\_tau1 & 0.0000 & 0.0000 & --- & [0, 1] \\
+sigma\_tau2 & 0.0000 & 0.0000 & --- & [0, 1] \\
+c\_E & 0.0518 & 0.0185 & 0.0105 & [-0.15, 0.25] \\
+phi\_min & 0.0216 & 0.0149 & 0.0060 & [0.003, 0.15] \\
+delta\_phi & 0.0000 & 0.0000 & 0.0086 & [0, 0.25] \\
+mu\_dec & 0.2698 & 0.3039 & 0.1810 & [0, 3.5] \\
+mW\_crit & -0.3000 & -0.0697 & 0.7943 & [-0.3, 1.5] \\
+eta\_alpha & 0.0500 & 0.0500 & 0.1911 & [0.05, 1] \\
+\bottomrule
+\end{tabular}
+\caption{Full posterior parameters and identifiability. Mode A / Mode B are the two frozen posterior modes of the 39-parameter state-dependent nonlinear recharge oscillator (33 backbone + 6 nonlinear). Laplace SE is reported for the six free nonlinear parameters (in-bounds difference Hessian with PSD projection and prior-precision floor); all six SEs are at or below their prior SD. Internal scaling: 1 SST unit = 1 K, 1 thermocline/memory ($h_E, h_W, m_W$) unit = 10 m, 1 wind-stress unit = $10^{-2}$ N m$^{-2}$. Internal scaling: 1 SST unit = 1 K, 1 thermocline/memory ($h_E, h_W, m_W$) unit = 10 m, 1 wind-stress unit = $10^{-2}$ N m$^{-2}$. m$_W^{crit}$ sits at its lower bound with a monotone profile likelihood over the scanned grid [-0.20, 0.90]: profile 5D-NLL = 502.828 / 503.167 / 503.558 / 503.973 / 510.334 nats (range 7.51 nats) --- the threshold is weakly identified in isolation, which motivates the CNOP-P gate analysis.}
+\label{tab:tableS1}
+\end{table}

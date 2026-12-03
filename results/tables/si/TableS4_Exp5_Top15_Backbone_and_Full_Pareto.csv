@@ -1,0 +1,62 @@
+﻿Entry,Station / budget,Lat,Lon (°E),Region,Equatorial,Standalone tr($R_{OI}$) / Pareto absolute deltas
+Backbone rank 1,0n137e,0,137,West,yes,2.485
+Backbone rank 2,2s140w,-2,220,East,yes,2.337
+Backbone rank 3,2n137e,2,137,West,yes,2.450
+Backbone rank 4,5s95w,-5,265,East,no,2.610
+Backbone rank 5,0n140w,0,220,East,yes,2.417
+Backbone rank 6,0n110w,0,250,East,yes,3.264
+Backbone rank 7,0n147e,0,147,West,yes,2.700
+Backbone rank 8,5n137e,5,137,West,no,2.220
+Backbone rank 9,2s156e,-2,156,West,yes,2.691
+Backbone rank 10,2s155w,-2,205,East,yes,1.836
+Backbone rank 11,5s156e,-5,156,West,no,2.333
+Backbone rank 12,8n95w,8,265,East,no,2.208
+Backbone rank 13,8s95w,-8,265,East,no,2.202
+Backbone rank 14,2n147e,2,147,West,yes,2.652
+Backbone rank 15,0n156e,0,156,West,yes,2.782
+Pareto Random,k=1,—,—,—,—,T$_E$ -0.0003 K; h$_W$ -0.260 m
+Pareto Random,k=3,—,—,—,—,T$_E$ -0.0002 K; h$_W$ -0.602 m
+Pareto Random,k=5,—,—,—,—,T$_E$ -0.0004 K; h$_W$ -0.830 m
+Pareto Random,k=8,—,—,—,—,T$_E$ -0.0011 K; h$_W$ -1.043 m
+Pareto Random,k=10,—,—,—,—,T$_E$ -0.0017 K; h$_W$ -1.186 m
+Pareto Random,k=15,—,—,—,—,T$_E$ -0.0021 K; h$_W$ -1.389 m
+Pareto Uniform Grid,k=1,—,—,—,—,T$_E$ 0.0002 K; h$_W$ -0.905 m
+Pareto Uniform Grid,k=3,—,—,—,—,T$_E$ -0.0003 K; h$_W$ -1.222 m
+Pareto Uniform Grid,k=5,—,—,—,—,T$_E$ -0.0002 K; h$_W$ -1.291 m
+Pareto Uniform Grid,k=8,—,—,—,—,T$_E$ -0.0017 K; h$_W$ -1.375 m
+Pareto Uniform Grid,k=10,—,—,—,—,T$_E$ -0.0026 K; h$_W$ -1.424 m
+Pareto Uniform Grid,k=15,—,—,—,—,T$_E$ -0.0027 K; h$_W$ -1.514 m
+Pareto OI-Trace,k=1,—,—,—,—,T$_E$ 0.0000 K; h$_W$ -1.094 m
+Pareto OI-Trace,k=3,—,—,—,—,T$_E$ -0.0020 K; h$_W$ -1.346 m
+Pareto OI-Trace,k=5,—,—,—,—,T$_E$ -0.0031 K; h$_W$ -1.444 m
+Pareto OI-Trace,k=8,—,—,—,—,T$_E$ -0.0027 K; h$_W$ -1.541 m
+Pareto OI-Trace,k=10,—,—,—,—,T$_E$ -0.0024 K; h$_W$ -1.574 m
+Pareto OI-Trace,k=15,—,—,—,—,T$_E$ -0.0024 K; h$_W$ -1.626 m
+Pareto LSV-Targeted,k=1,—,—,—,—,T$_E$ -0.0009 K; h$_W$ -0.747 m
+Pareto LSV-Targeted,k=3,—,—,—,—,T$_E$ -0.0024 K; h$_W$ -1.086 m
+Pareto LSV-Targeted,k=5,—,—,—,—,T$_E$ -0.0029 K; h$_W$ -1.283 m
+Pareto LSV-Targeted,k=8,—,—,—,—,T$_E$ -0.0023 K; h$_W$ -1.440 m
+Pareto LSV-Targeted,k=10,—,—,—,—,T$_E$ -0.0025 K; h$_W$ -1.498 m
+Pareto LSV-Targeted,k=15,—,—,—,—,T$_E$ -0.0026 K; h$_W$ -1.600 m
+Pareto CNOP-ENSO,k=1,—,—,—,—,T$_E$ -0.0022 K; h$_W$ -0.381 m
+Pareto CNOP-ENSO,k=3,—,—,—,—,T$_E$ -0.0032 K; h$_W$ -1.054 m
+Pareto CNOP-ENSO,k=5,—,—,—,—,T$_E$ -0.0027 K; h$_W$ -1.176 m
+Pareto CNOP-ENSO,k=8,—,—,—,—,T$_E$ -0.0025 K; h$_W$ -1.328 m
+Pareto CNOP-ENSO,k=10,—,—,—,—,T$_E$ -0.0027 K; h$_W$ -1.436 m
+Pareto CNOP-ENSO,k=15,—,—,—,—,T$_E$ -0.0025 K; h$_W$ -1.575 m
+Pareto CNOP-Decoupling,k=1,—,—,—,—,T$_E$ -0.0006 K; h$_W$ -0.980 m
+Pareto CNOP-Decoupling,k=3,—,—,—,—,T$_E$ -0.0017 K; h$_W$ -1.302 m
+Pareto CNOP-Decoupling,k=5,—,—,—,—,T$_E$ -0.0033 K; h$_W$ -1.415 m
+Pareto CNOP-Decoupling,k=8,—,—,—,—,T$_E$ -0.0028 K; h$_W$ -1.506 m
+Pareto CNOP-Decoupling,k=10,—,—,—,—,T$_E$ -0.0028 K; h$_W$ -1.534 m
+Pareto CNOP-Decoupling,k=15,—,—,—,—,T$_E$ -0.0028 K; h$_W$ -1.614 m
+Pareto CNOP-Adaptive,k=1,—,—,—,—,T$_E$ -0.0020 K; h$_W$ -0.467 m
+Pareto CNOP-Adaptive,k=3,—,—,—,—,T$_E$ -0.0031 K; h$_W$ -1.128 m
+Pareto CNOP-Adaptive,k=5,—,—,—,—,T$_E$ -0.0028 K; h$_W$ -1.231 m
+Pareto CNOP-Adaptive,k=8,—,—,—,—,T$_E$ -0.0024 K; h$_W$ -1.369 m
+Pareto CNOP-Adaptive,k=10,—,—,—,—,T$_E$ -0.0025 K; h$_W$ -1.449 m
+Pareto CNOP-Adaptive,k=15,—,—,—,—,T$_E$ -0.0025 K; h$_W$ -1.584 m
+Real 1995–2010 full,—,—,—,—,—,T$_E$ 0.8189 K; h$_W$ 1.236 m
+Real 1995–2010 degraded,—,—,—,—,—,T$_E$ 0.8399 K; h$_W$ 2.922 m
+Counterfactual 2020–24 degraded base,—,—,—,—,—,h$_W$ 4.582 m
+Counterfactual 2020–24 GODAS-proxy full,—,—,—,—,—,h$_W$ 1.617 m

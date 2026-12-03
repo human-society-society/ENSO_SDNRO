@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+Group / experiment & Subsurface share / $k=1$ Pareto & $\gamma_{NL}$ ($\tau=9$) / $k=3$ Pareto & $S_{IP}^{RMS,obj}$ / $k=3$ $p$ vs Random \\
+\midrule
+Neutral (B1) --- ENSO & 0.779 & 1.224 & 0.0160 \\
+Neutral (B1) --- Decoupling & 0.548 & 1.016 & 0.0053 \\
+Neutral (B1) --- CVaR$_{0.95}$ & 0.784 & --- & -0.0719 \\
+Precond. La Ni\~{n}a (B2) --- ENSO & 0.807 & 1.169 & -0.0674 \\
+Precond. La Ni\~{n}a (B2) --- Decoupling & 0.902 & 1.530 & 0.1308 \\
+Precond. La Ni\~{n}a (B2) --- CVaR$_{0.95}$ & 0.824 & --- & -0.1670 \\
+Warm Transition (B3) --- ENSO & 0.811 & 1.132 & 0.0382 \\
+Warm Transition (B3) --- Decoupling & 0.944 & 1.513 & 0.0441 \\
+Warm Transition (B3) --- CVaR$_{0.95}$ & 0.804 & --- & -0.0627 \\
+TAO Degradation: West-drop hazard ratio (h$_W$ recon, 50-group MC) & 11.68 [95\% CI 9.58, 14.48], p $<$ 0.0005 & --- & --- \\
+TPOS Targeting: Random & T$_E$ -0.0003 K / h$_W$ -0.260 m & T$_E$ -0.0002 K / h$_W$ -0.602 m & --- \\
+TPOS Targeting: Uniform Grid & T$_E$ 0.0002 K / h$_W$ -0.905 m & T$_E$ -0.0003 K / h$_W$ -1.222 m & --- \\
+TPOS Targeting: OI-Trace & T$_E$ 0.0000 K / h$_W$ -1.094 m & T$_E$ -0.0020 K / h$_W$ -1.346 m & --- \\
+TPOS Targeting: LSV-Targeted & T$_E$ -0.0009 K / h$_W$ -0.747 m & T$_E$ -0.0024 K / h$_W$ -1.086 m & --- \\
+TPOS Targeting: CNOP-ENSO & T$_E$ -0.0022 K / h$_W$ -0.381 m & T$_E$ -0.0032 K / h$_W$ -1.054 m & p 0.0000 ($<$0.0005) \\
+TPOS Targeting: CNOP-Decoupling & T$_E$ -0.0006 K / h$_W$ -0.980 m & T$_E$ -0.0017 K / h$_W$ -1.302 m & p 0.1080 \\
+TPOS Targeting: CNOP-Adaptive & T$_E$ -0.0020 K / h$_W$ -0.467 m & T$_E$ -0.0031 K / h$_W$ -1.128 m & p 0.0000 ($<$0.0005) \\
+\bottomrule
+\end{tabular}
+\caption{CNOP and observation-targeting summary. Block 1: CNOP-I subsurface (h$_E$, h$_W$, m$_W$) energy share, nonlinear amplification at $\tau$=9 months, and the authoritative synergy $S_{IP}^{RMS,obj} = (\sqrt{J_{IP}} - \sqrt{J_I} - \sqrt{J_P}) / (\sqrt{J_I} + \sqrt{J_P})$ (for the CVaR rows this is the sqrt(CVaR) caliber; all three CVaR values are negative). Block 2: TAO degradation west-drop hazard ratio with 95\% cluster-bootstrap CI. Block 3: TPOS targeting tight-budget Pareto absolute deltas vs the degraded baseline (negative = improvement), with k=1/k=3 forecast T$_E$|L6 and reconstruction h$_W$ values and the k=3 cluster-bootstrap p against Random (p-floor 0.0005).}
+\label{tab:table3}
+\end{table}

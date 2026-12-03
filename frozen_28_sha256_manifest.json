@@ -1,0 +1,147 @@
+{
+  "count": 28,
+  "files": [
+    {
+      "bytes": 48777,
+      "path": "src/preprocessing.py",
+      "sha256": "5bb1d16d040243390d79b81fc508f3563d9cc3f5494dc634c8a389f3e19a585c"
+    },
+    {
+      "bytes": 93094,
+      "path": "src/tao_oi.py",
+      "sha256": "463d0c69d4cc70bd17577020b7dd43f36a2e1957c090cb7213d64c1d44853485"
+    },
+    {
+      "bytes": 15342,
+      "path": "src/sd_nro.py",
+      "sha256": "0e83d8daefa4b237de70b57aa73c9e6b36302c6d97152b885ef584bbd29e2784"
+    },
+    {
+      "bytes": 16527,
+      "path": "src/baselines.py",
+      "sha256": "ea2f39ed0e1ab28f2fc61e331494e87519d54963b45d3de3abb564ada6012ce2"
+    },
+    {
+      "bytes": 14001,
+      "path": "src/step3_metrics.py",
+      "sha256": "a13a18371820a9e06e058b30eb82f3dddce9a9796c0552dcac8308093ac48c21"
+    },
+    {
+      "bytes": 23829,
+      "path": "src/step3_calibration.py",
+      "sha256": "a004b47a748347bef39bf92dacb9e5e272873d0e77f266059c144a97e51650b5"
+    },
+    {
+      "bytes": 51504,
+      "path": "src/gm_cgns.py",
+      "sha256": "3a7c2b8c9afe25ee0a406e31c6bb7ce123c08989a823c659aed76b3eaea72833"
+    },
+    {
+      "bytes": 21855,
+      "path": "src/enkf.py",
+      "sha256": "abc4c8a3841c8757d93a42c9de43121be426af08c72529c711c1bb6db24d5c55"
+    },
+    {
+      "bytes": 16841,
+      "path": "src/step4_zc_assim.py",
+      "sha256": "5b1c4883afcc4498efc96bdc00cf3f3dfa82a2af1db3cc3963d135b9d9cd6405"
+    },
+    {
+      "bytes": 21706,
+      "path": "src/step4_hindcast_eval.py",
+      "sha256": "6ce056710817354f0b1d1f419456eb0612c73a0216d9f6250e7fec0d2355cec6"
+    },
+    {
+      "bytes": 11035,
+      "path": "results/models/step3_fitted_params.npz",
+      "sha256": "021deaf85b310e67cd55d38d6d1588617b779ba439dd34764781678e0f390b67"
+    },
+    {
+      "bytes": 16619,
+      "path": "results/exp2/causal_expanding_params.npz",
+      "sha256": "b558f8aba17876845b56801896a6cc201f852a4030258fddda2672c819f99542"
+    },
+    {
+      "bytes": 37025,
+      "path": "results/exp2/oi_params_1980_1994.npz",
+      "sha256": "192c9d5b5c713c734b089eab748a4cadbe6bbefc06fb2cdf1d2598f3cd79e33d"
+    },
+    {
+      "bytes": 470742,
+      "path": "results/exp2/step4_assimilation_states.npz",
+      "sha256": "3af2d0ddf47e339d76535513a354c132b2d23c1ae97c1e62a7f583aa32eff09e"
+    },
+    {
+      "bytes": 51901,
+      "path": "src/cnop_solver.py",
+      "sha256": "1e0e4c6309a2e394bb20aca5cf387d5f1a0f71826b4ff4b11556ffee4e3c791f"
+    },
+    {
+      "bytes": 79188,
+      "path": "scripts/run_step5_exp3.py",
+      "sha256": "129b4bc4a01543ed0ee4b4c534c2512f2bfaaba0246dc4693b718b7a346b2ccb"
+    },
+    {
+      "bytes": 2479012,
+      "path": "results/exp3/step5_cnop_results.npz",
+      "sha256": "68de52041205642cb31e0efbfae67e8a7c4c225b9a79e35db60be11c089e58af"
+    },
+    {
+      "bytes": 417368,
+      "path": "results/audit/step5_exp3_audit.json",
+      "sha256": "fb6bead527e0259fcb99ec937f68322ae3b7b8b8effd38b4184a9bf346e3e868"
+    },
+    {
+      "bytes": 54118,
+      "path": "results/audit/step5_6_supplement.json",
+      "sha256": "819ce39bd00073db986701a7d950f7a219b492f61e1b22225ff83e82de850587"
+    },
+    {
+      "bytes": 37210,
+      "path": "data_processed/oi_operator_params.npz",
+      "sha256": "1c223a0cb494dd777e047eac89c013dc8d2b61c4b6bd7b2a4305f008296bf53b"
+    },
+    {
+      "bytes": 9045,
+      "path": "data_processed/tao_nominal_sites.parquet",
+      "sha256": "9258fb8b2d07e132261964f26852e30dd46a905e3840caf6cd2fe694d0c16504"
+    },
+    {
+      "bytes": 243282,
+      "path": "data_processed/tao_monthly_obs_and_mask.parquet",
+      "sha256": "1d99b67fedb71c1ae464537adfbcce3575a41ac75364de4110b3cba1fc0d79ba"
+    },
+    {
+      "bytes": 53164,
+      "path": "src/step6_osse.py",
+      "sha256": "4293daac471cfa338c4c1d3efb688e1feed3c4bf02438faa3f5001163f1596e5"
+    },
+    {
+      "bytes": 23574,
+      "path": "src/step6_tpos_opt.py",
+      "sha256": "9ed371faea6727f9beafc8055138837c35d0df271ce3fb4ed6a64bfca5fc20f4"
+    },
+    {
+      "bytes": 155114,
+      "path": "scripts/run_exp4_exp5.py",
+      "sha256": "9f19568b8b4ef48480795ef520205949f15ebbc64f1e998a07ff322d16824c20"
+    },
+    {
+      "bytes": 3357705,
+      "path": "results/exp4_exp5/step6_exp4_osse_results.npz",
+      "sha256": "96dc1227c92a6486fbad4f222daf9fc60a2472470bee2ce14235f2a22dadff8b"
+    },
+    {
+      "bytes": 150042,
+      "path": "results/exp4_exp5/step6_exp5_tpos_results.npz",
+      "sha256": "66a14ef68d7286b24de36dbea7d98e2ff3d8a7ecc9d0bdac43980d70554e93aa"
+    },
+    {
+      "bytes": 1950006,
+      "path": "results/audit/step6_exp4_exp5_audit.json",
+      "sha256": "ac0de027e599493f2334a84a8a781df4e40500fdbe108f0924895e147c604557"
+    }
+  ],
+  "generated_by": "step7b_handoff_pack.py (read-only; upstream files untouched)",
+  "purpose": "Step 7B read-only frozen-28 checksum manifest"
+}
